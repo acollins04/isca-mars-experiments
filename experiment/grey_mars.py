@@ -127,7 +127,7 @@ namelist = Namelist({
     'damping_driver_nml': {
         'do_rayleigh': True,
         'trayfric': -0.125,              # neg. value: time in *days*
-        'sponge_pbottom':  0.5,           #Bottom of the model's sponge down to 50hPa (units are Pa)
+        'sponge_pbottom':  0.5,           #Bottom of the model's sponge (units are Pa)
         'do_conserve_energy': True,             
     },
 
