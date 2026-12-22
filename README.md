@@ -13,7 +13,7 @@ The work involved:
 ## Repository Structure
 
 - `experiment/` — modified Isca experiment scripts for Martian obliquity simulations
-- `analysis/` — notebooks and scripts for analysing simulation output
+- `analysis/` — notebooks and scripts for analysing simulation output (complete analysis code is not currently included)
 - `figures/` — selected figures from the project
 - `sbatch/` — SLURM batch scripts used for model runs
 
