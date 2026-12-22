@@ -32,10 +32,10 @@ print(f"Found {len(file_list)} files, total size: {len(file_list)*200/1024:.1f} 
 combined_ds = xr.open_mfdataset(
     file_list,
     combine='by_coords',
-    parallel=True, # Reads files in paraellel instead of sequentially to speed up file reading
+    parallel=True, # Reads files in parallel instead of sequentially to speed up file reading
     decode_times=False, # For Mars non-standard time units
     chunks={'time': 30, 'lon': 72, 'lat': 46}, # Defines Dask chunks for lazy computation
-    data_vars='minimal' # Lazily loads variables to save memory
+    data_vars='minimal' # Join time-dependent data without duplicating time-independent variables
 )
 
 print("\nDataset loaded")
