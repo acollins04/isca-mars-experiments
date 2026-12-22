@@ -120,7 +120,7 @@ namelist = Namelist({
     
     'sat_vapor_pres_nml': {
         'do_simple':True,
-        'tcmin_simple':  -600,    #Changed tcmin to tcmin_simple and expanded low bound   
+        'tcmin_simple':  -600,    #Changed tcmin to tcmin_simple and expanded lower bound   
         'tcmax_simple': 2000,     #Changed tcmax to tcmax_simple and expanded upper bound
     },
     
