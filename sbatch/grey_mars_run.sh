@@ -1,3 +1,6 @@
+# SLURM submission script used on the University of St Andrews HPC system Hypatia.
+# Personal username replaced with $USER for public sharing.
+
 #!/bin/bash
 #SBATCH --job-name=grey_mars_full
 #SBATCH --output="/home/$USER/Isca_mars/grey_mars/grey_mars_full_output.txt"
